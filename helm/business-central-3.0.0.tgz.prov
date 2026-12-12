@@ -1,0 +1,76 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: changed
+      description: Chart is now published from https://scholtz.github.io/bc-helm-charts/helm/
+    - kind: changed
+      description: Default Business Central version updated to 29.2.59433.0 (on-premises artifacts)
+    - kind: changed
+      description: Default image tag is now the maintained ltsc2019 tag of the generic image
+    - kind: added
+      description: values.schema.json, signed chart packages and Artifact Hub metadata
+    - kind: added
+      description: Optional service account, configurable probes, extra env, volumes, labels and service options
+    - kind: fixed
+      description: The publish job pods are no longer selected by the Business Central service
+    - kind: fixed
+      description: The generated admin password is kept across upgrades
+  artifacthub.io/links: |
+    - name: Chart source
+      url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - name: Issues
+      url: https://github.com/scholtz/bc-helm-charts/issues
+    - name: Business Central
+      url: https://dynamics.microsoft.com/en-us/business-central/overview/
+    - name: Business Central container images
+      url: https://github.com/microsoft/nav-docker
+  artifacthub.io/signKey: |
+    fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+    url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+apiVersion: v2
+appVersion: 29.2.59433.0
+description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+  on Kubernetes
+home: https://github.com/scholtz/bc-helm-charts
+icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+keywords:
+- - Microsoft
+- - Dynamics 365
+- - Business Central
+- - ERP
+- - Windows
+kubeVersion: '>=1.19.0-0'
+maintainers:
+- - name: scholtz
+  url: https://github.com/scholtz
+name: business-central
+sources:
+- - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+- - https://github.com/microsoft/nav-docker
+- - https://github.com/microsoft/BCApps
+type: application
+version: 3.0.0
+
+...
+files:
+  business-central-3.0.0.tgz: sha256:916c06e98b05911af718732266d7c80631973148542711d773aec49c3c3e86e3
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrHVWqCRDBAlRakKNZZEUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnOecTtrtnThvJTlE0UuwWH7CCwSZh9551dLdOYy9S3REW
+IQRMShuNyz2FyCU23DTBAlRakKNZZAAAmMcP/islCfewQuGFszGq/BeloX8mIvy8
+2QFLyiFkdDkO/D9xZVjSWuN534EUxWCH2PysYXtMmDGXCDqmlHF35ST3TJuecwTk
+vigvH3ZhEY5cWiQOddd5o6GxNW31idByshQKhG47QA7hW0tXnGwxAQ0n5CGXdz3/
+zGy3fIYC8G1j/T+PQdI9tvrl2Ym9ZJjj1bxM+Eok+UBp2nKNsdn8uwtSGhb74Hb1
+4zcuvZATxkNALmWIkRmbnOAtDzrYUxdqXdxvF4cjo6cRSY/fEQB2HD3m24D21KPM
+FU1p062qynKXqaDRX+zxqGvJjN67Ar03apCyUDC5PHBzREGD1tJQtaAWahg7oauj
+/xN9ZZztnOvzdbO9vAOadGVUAyX53/MaUtZd6nklTTBEuI3Y/euth8xpl6zsmaqh
+dyVd/2FIsWMRfBcBIXcrXC/lc72hQpRW80NUg1txM5WaGjx//l6gzDyejBnxx3wB
+aiJqpr+tyVSzEjCht0e8PMGw6nxJbh+S8RR7FvO+tR8AUC6NFJ3Qz2awE95cZpnz
+fP1OBaF47q8Yu2yJYojGH/xbrquK1ZiIBJTYEqm+BuMt2apkVFUpzJUNoIiDL05e
+XPQ5j5shNrRbtYd0JFGhdPsA9u93URYkhe7HaWdh77+5D3Wk2ByIuR3st+wcEUmV
+U/30VHOODvHYTlnB
+-----END PGP SIGNATURE-----
