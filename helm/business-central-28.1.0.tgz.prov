@@ -1,0 +1,65 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: changed
+      description: Chart with the default values for Business Central 28.1 (28.1.49838.49886)
+  artifacthub.io/license: MIT
+  artifacthub.io/links: |
+    - name: Chart source
+      url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - name: Issues
+      url: https://github.com/scholtz/bc-helm-charts/issues
+    - name: Business Central
+      url: https://dynamics.microsoft.com/en-us/business-central/overview/
+    - name: Business Central container images
+      url: https://github.com/microsoft/nav-docker
+  artifacthub.io/signKey: |
+    fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+    url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+apiVersion: v2
+appVersion: 28.1.49838.49886
+description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+  on Kubernetes
+home: https://github.com/scholtz/bc-helm-charts
+icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+keywords:
+- - Microsoft
+- - Dynamics 365
+- - Business Central
+- - ERP
+- - Windows
+kubeVersion: '>=1.19.0-0'
+maintainers:
+- - name: scholtz
+  url: https://github.com/scholtz
+name: business-central
+sources:
+- - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+- - https://github.com/microsoft/nav-docker
+- - https://github.com/microsoft/BCApps
+type: application
+version: 28.1.0
+
+...
+files:
+  business-central-28.1.0.tgz: sha256:c803136624d3184035984a82f21d70e5b9d221c1d42e46d9551c447949e05ccd
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrHVhfCRDBAlRakKNZZEUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnynJZDT12pjsg/YScsM83XHFBUhf1AgGsdniERGwQcmkW
+IQRMShuNyz2FyCU23DTBAlRakKNZZAAA8ekP/iHQLZjO48FYds9A5w4O2gGK1qQ+
+FyFWAvxLOIbho4GxuR1A/ANzUHWriPY3OeEd9TmVOvPr7zj0GiR8r9b5j0FTIYrr
+j6uoNeMcWwSVV9XCQI+npYmaC9VJp8BGeAdtLOVvhuWtzyHcsiS3AeFoFNnw0M22
++VnUlIUA+ePVPrU6qybFF+bx9Q6r626CWwTlNoUaXCiFjQC1iu0y9MQzmVcFMHh3
+45amrjSiNDzbWZFPqJBjnHy1M9RyXXXqltz+sDYGwJKUR5/QBRrwWyQv8EK94mrU
+6fOdmfoX4PYgCpX4VH+Buc6gQticoTmoqayEf9STRrKY4rg1zN+i7ol8KZPZWisd
+UMVwA8nsCSwHSEpZjMHycsvbyJVblCH0ql02X+Vk8fedWLJCFuDfwaeBWERYviyU
+Mwtnz2X3zWQ+cMtZSchiZClrk67ATN4GiLWhKNJdClTZ4cqVFirvtbNa1cUst2IP
+gaPOv178hM8V1+Vvl6DAs9ooxAlp7VqxV7qvz1a763v45zYbw2ArxZAdrpaSBZG3
+UN2izsBkDY6t8z66xvI17AICwLcF8YoHgYkhQ6/F8FODk9SqsA7qXkB8An1vLq78
+8FgfUOA1kfndFJQF6H5twpQLgC5b8PRGpBxeDbqHND9RpRN92tj4KEn1eF8CD1y0
+SzwI9m1i9eDPdKPC
+-----END PGP SIGNATURE-----

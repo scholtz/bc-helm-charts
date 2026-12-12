@@ -1,0 +1,1192 @@
+apiVersion: v1
+entries:
+  business-central:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 29.2 (29.2.59433.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 29.2.59433.0
+    created: "2026-12-12T14:21:21.391613917Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 0bd0539237cb19a53b3641f3a77c4febd28bc7c76d3f3cd90eb081f297ec5f87
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-29.2.0.tgz
+    version: 29.2.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 29.1 (29.1.57326.57497)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 29.1.57326.57497
+    created: "2026-12-12T14:21:21.390561927Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: d1eb9ee87c905c8813db089bbd64cfeefd92fd4574cc60d6b3ba283b00de4b71
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-29.1.0.tgz
+    version: 29.1.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 29.0 (29.0.54011.55407)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 29.0.54011.55407
+    created: "2026-12-12T14:21:21.389517552Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 35bf780c0d1e2f82c7d7b0cc3e2c1879a0c1d186116068b02d489d7d7d03b8d1
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-29.0.0.tgz
+    version: 29.0.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.8 (28.8.59426.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.8.59426.0
+    created: "2026-12-12T14:21:21.388450904Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 5db81f57af1e128e6b13393152ee8e018e8ae67a07d5aae7575ddaac4d04f8d0
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.8.0.tgz
+    version: 28.8.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.7 (28.7.57329.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.7.57329.0
+    created: "2026-12-12T14:21:21.387286003Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: ed1e6c23ed1ac7acc985520235f01de134399684418589f3da02f2dc97d45370
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.7.0.tgz
+    version: 28.7.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.6 (28.6.55443.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.6.55443.0
+    created: "2026-12-12T14:21:21.385441199Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 0f6304851d8d2233f1531a38c2106bcfc96f8e060cad9f71f6b1e19d26e025c9
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.6.0.tgz
+    version: 28.6.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.5 (28.5.54151.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.5.54151.0
+    created: "2026-12-12T14:21:21.384401813Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 21433dfe6ae1ecd471693bd7c9ee630f534fee12f051bfdab684bd7c518765c1
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.5.0.tgz
+    version: 28.5.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.4 (28.4.53241.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.4.53241.0
+    created: "2026-12-12T14:21:21.383351316Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: ef79b195aed26de63d2db06dd8bf09bb6016577c6ba7daae4f8c7df8f309b835
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.4.0.tgz
+    version: 28.4.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.3 (28.3.52162.52222)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.3.52162.52222
+    created: "2026-12-12T14:21:21.382260574Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: e0a420e1cfad87db44fa358517313fa0e268e920dbce51a40760fe527d4666db
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.3.0.tgz
+    version: 28.3.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.2 (28.2.50931.51034)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.2.50931.51034
+    created: "2026-12-12T14:21:21.38119562Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: a7cfc772c4fba60b759036b6475306429a596c972c19ce8150363063e6924cc4
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.2.0.tgz
+    version: 28.2.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.1 (28.1.49838.49886)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.1.49838.49886
+    created: "2026-12-12T14:21:21.380098125Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: c803136624d3184035984a82f21d70e5b9d221c1d42e46d9551c447949e05ccd
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.1.0.tgz
+    version: 28.1.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 28.0 (28.0.46665.48549)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 28.0.46665.48549
+    created: "2026-12-12T14:21:21.378124578Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 6ceea57753f8f6e34cbb6cb611c6065a98457282d3f0ffc6f4118a5ad101e208
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-28.0.0.tgz
+    version: 28.0.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.14 (27.14.59423.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.14.59423.0
+    created: "2026-12-12T14:21:21.367650737Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 563de69c110b9b01e1b3466c07c04fab820876017fe53a9aef759d723a0746f4
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.14.0.tgz
+    version: 27.14.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.13 (27.13.57301.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.13.57301.0
+    created: "2026-12-12T14:21:21.366532263Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 11d6ec5c15bf56205d40d66f798f73f7bc269d642850a2833a6676ac10e57e1d
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.13.0.tgz
+    version: 27.13.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.12 (27.12.55425.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.12.55425.0
+    created: "2026-12-12T14:21:21.365402969Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: daed06bb2df750bf6bbd9179fb9373b1dae2197462dac7d51e4954d2dd18a315
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.12.0.tgz
+    version: 27.12.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.11 (27.11.54058.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.11.54058.0
+    created: "2026-12-12T14:21:21.363340961Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: ba8e53d8452410dbf55c91d9ec49f8ec5482ed3459a0994829523182b5f026bb
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.11.0.tgz
+    version: 27.11.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.10 (27.10.53179.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.10.53179.0
+    created: "2026-12-12T14:21:21.362142847Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: fdb2ac8de94c052191741da8f63711cecd52ca58a4ba9e5b7522ea7938df330a
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.10.0.tgz
+    version: 27.10.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.9 (27.9.52145.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.9.52145.0
+    created: "2026-12-12T14:21:21.377056748Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 0d6e845610db1932153c7f5d52d28a7124ad2d06dffd244619b67baf14ffc76d
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.9.0.tgz
+    version: 27.9.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.8 (27.8.50894.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.8.50894.0
+    created: "2026-12-12T14:21:21.375998697Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: a67cbddf64476460811f5088d5db37009a0a5db307f5a4893b32fdba9f121c4e
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.8.0.tgz
+    version: 27.8.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.7 (27.7.49739.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.7.49739.0
+    created: "2026-12-12T14:21:21.374893097Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 7184f4f4ff7162fa7d218537051a5525e85aa49ef9e86ae9afccfe598f3e719f
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.7.0.tgz
+    version: 27.7.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.6 (27.6.48260.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.6.48260.0
+    created: "2026-12-12T14:21:21.373830538Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 5188fe8f6ec6a6a44ad507460d775dc401128411a9af3cc1dae49d4b1c567104
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.6.0.tgz
+    version: 27.6.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.5 (27.5.46862.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.5.46862.0
+    created: "2026-12-12T14:21:21.372709609Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 1175c5d5eec5385900c20e23f5fa018b8e4773b337c737ad616e629baa1d3f58
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.5.0.tgz
+    version: 27.5.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.4 (27.4.45366.45458)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.4.45366.45458
+    created: "2026-12-12T14:21:21.370895332Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 512ac38a3ab3e85f5647f2459955dabee2d4d64ce307dd8731696363b6377cb0
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.4.0.tgz
+    version: 27.4.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.3 (27.3.44313.44331)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.3.44313.44331
+    created: "2026-12-12T14:21:21.369821121Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 8c80e3ba32f83f68d3025d57cfdc9233e2b5717e2bfc5e27d1cfbc7a5669a1e8
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.3.0.tgz
+    version: 27.3.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.2 (27.2.42879.0)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.2.42879.0
+    created: "2026-12-12T14:21:21.368746228Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: a2fe633ee9912325c4281f12d260b19071811800200979c6417e9fa2ac82d1db
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.2.0.tgz
+    version: 27.2.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.1 (27.1.41698.41776)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.1.41698.41776
+    created: "2026-12-12T14:21:21.360967486Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: 6c36f4dac2a2aae879c6b67914b91a5f0754cb0012746f358c1b67477db54913
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.1.0.tgz
+    version: 27.1.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Chart with the default values for Business Central 27.0 (27.0.38460.40242)
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Chart source
+          url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+        - name: Issues
+          url: https://github.com/scholtz/bc-helm-charts/issues
+        - name: Business Central
+          url: https://dynamics.microsoft.com/en-us/business-central/overview/
+        - name: Business Central container images
+          url: https://github.com/microsoft/nav-docker
+      artifacthub.io/signKey: |
+        fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+        url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+    apiVersion: v2
+    appVersion: 27.0.38460.40242
+    created: "2026-12-12T14:21:21.359745489Z"
+    description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+      on Kubernetes
+    digest: ed828abe8aeb991bc6426e75dd734e216903e77d83186bd6b92c1edca4c67d6c
+    home: https://github.com/scholtz/bc-helm-charts
+    icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+    keywords:
+    - Microsoft
+    - Dynamics 365
+    - Business Central
+    - ERP
+    - Windows
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - name: scholtz
+      url: https://github.com/scholtz
+    name: business-central
+    sources:
+    - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - https://github.com/microsoft/nav-docker
+    - https://github.com/microsoft/BCApps
+    type: application
+    urls:
+    - https://scholtz.github.io/bc-helm-charts/helm/business-central-27.0.0.tgz
+    version: 27.0.0
+generated: "2026-12-12T14:21:21.358456616Z"
