@@ -2,7 +2,7 @@ apiVersion: v2
 name: business-central
 description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central on Kubernetes
 type: application
-version: 29.2.0
+version: 29.2.1
 kubeVersion: ">=1.19.0-0"
 appVersion: 29.2.59433.0
 keywords:

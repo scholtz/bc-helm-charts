@@ -1,6 +1,6 @@
 # Microsoft Dynamics 365 Business Central
 
-![Version: 29.2.0](https://img.shields.io/badge/Version-29.2.0-informational?style=flat-square)  ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)  ![AppVersion: 29.2.59433.0](https://img.shields.io/badge/AppVersion-29.2.59433.0-informational?style=flat-square)
+![Version: 29.2.1](https://img.shields.io/badge/Version-29.2.1-informational?style=flat-square)  ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)  ![AppVersion: 29.2.59433.0](https://img.shields.io/badge/AppVersion-29.2.59433.0-informational?style=flat-square)
 
 > Streamline your processes, make smarter decisions, and accelerate growth with Dynamics 365 Business Central — a comprehensive business management solution designed for small to medium-sized businesses.
 >
