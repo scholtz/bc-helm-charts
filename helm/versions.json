@@ -2,163 +2,163 @@
   "27.0": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.0.38460.40242/w1",
     "bc": "27.0.38460.40242",
-    "chart": "27.0.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.0.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.1": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.1.41698.41776/w1",
     "bc": "27.1.41698.41776",
-    "chart": "27.1.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.1.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.10": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.10.53179.0/w1",
     "bc": "27.10.53179.0",
-    "chart": "27.10.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.10.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.11": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.11.54058.0/w1",
     "bc": "27.11.54058.0",
-    "chart": "27.11.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.11.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.12": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.12.55425.0/w1",
     "bc": "27.12.55425.0",
-    "chart": "27.12.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.12.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.13": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.13.57301.0/w1",
     "bc": "27.13.57301.0",
-    "chart": "27.13.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.13.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.14": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.14.59423.0/w1",
     "bc": "27.14.59423.0",
-    "chart": "27.14.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.14.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.2": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.2.42879.0/w1",
     "bc": "27.2.42879.0",
-    "chart": "27.2.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.2.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.3": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.3.44313.44331/w1",
     "bc": "27.3.44313.44331",
-    "chart": "27.3.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.3.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.4": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.4.45366.45458/w1",
     "bc": "27.4.45366.45458",
-    "chart": "27.4.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.4.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.5": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.5.46862.0/w1",
     "bc": "27.5.46862.0",
-    "chart": "27.5.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.5.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.6": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.6.48260.0/w1",
     "bc": "27.6.48260.0",
-    "chart": "27.6.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.6.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.7": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.7.49739.0/w1",
     "bc": "27.7.49739.0",
-    "chart": "27.7.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.7.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.8": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.8.50894.0/w1",
     "bc": "27.8.50894.0",
-    "chart": "27.8.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.8.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "27.9": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/27.9.52145.0/w1",
     "bc": "27.9.52145.0",
-    "chart": "27.9.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "27.9.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.0": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.0.46665.48549/w1",
     "bc": "28.0.46665.48549",
-    "chart": "28.0.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.0.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.1": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.1.49838.49886/w1",
     "bc": "28.1.49838.49886",
-    "chart": "28.1.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.1.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.2": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.2.50931.51034/w1",
     "bc": "28.2.50931.51034",
-    "chart": "28.2.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.2.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.3": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.3.52162.52222/w1",
     "bc": "28.3.52162.52222",
-    "chart": "28.3.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.3.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.4": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.4.53241.0/w1",
     "bc": "28.4.53241.0",
-    "chart": "28.4.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.4.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.5": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.5.54151.0/w1",
     "bc": "28.5.54151.0",
-    "chart": "28.5.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.5.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.6": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.6.55443.0/w1",
     "bc": "28.6.55443.0",
-    "chart": "28.6.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.6.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.7": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.7.57329.0/w1",
     "bc": "28.7.57329.0",
-    "chart": "28.7.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.7.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "28.8": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/28.8.59426.0/w1",
     "bc": "28.8.59426.0",
-    "chart": "28.8.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "28.8.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "29.0": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/29.0.54011.55407/w1",
     "bc": "29.0.54011.55407",
-    "chart": "29.0.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "29.0.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "29.1": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/29.1.57326.57497/w1",
     "bc": "29.1.57326.57497",
-    "chart": "29.1.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "29.1.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   },
   "29.2": {
     "artifactUrl": "https://bcartifacts-exdbf9fwegejdqak.b02.azurefd.net/onprem/29.2.59433.0/w1",
     "bc": "29.2.59433.0",
-    "chart": "29.2.0",
-    "digest": "10076eef37e84b1a49f67bb49c85ea1b3e512c70f4ce06cef8d2b3863dfbf21d"
+    "chart": "29.2.1",
+    "digest": "d7f0b9c0fbb79797a5836ad68f7cd14bf71585f3d0f2967f67b709b154c6b3d3"
   }
 }

@@ -1,0 +1,65 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: added
+      description: Artifact Hub repository metadata with the owners of the repository (verified publisher)
+  artifacthub.io/license: MIT
+  artifacthub.io/links: |
+    - name: Chart source
+      url: https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+    - name: Issues
+      url: https://github.com/scholtz/bc-helm-charts/issues
+    - name: Business Central
+      url: https://dynamics.microsoft.com/en-us/business-central/overview/
+    - name: Business Central container images
+      url: https://github.com/microsoft/nav-docker
+  artifacthub.io/signKey: |
+    fingerprint: 4C4A1B8DCB3D85C82536DC34C102545A90A35964
+    url: https://scholtz.github.io/bc-helm-charts/helm/pgp-public-key.asc
+apiVersion: v2
+appVersion: 27.3.44313.44331
+description: An unofficial Helm chart for Microsoft Dynamics 365 Business Central
+  on Kubernetes
+home: https://github.com/scholtz/bc-helm-charts
+icon: https://raw.githubusercontent.com/scholtz/bc-helm-charts/master/charts/business-central/logo.png
+keywords:
+- - Microsoft
+- - Dynamics 365
+- - Business Central
+- - ERP
+- - Windows
+kubeVersion: '>=1.19.0-0'
+maintainers:
+- - name: scholtz
+  url: https://github.com/scholtz
+name: business-central
+sources:
+- - https://github.com/scholtz/bc-helm-charts/tree/master/charts/business-central
+- - https://github.com/microsoft/nav-docker
+- - https://github.com/microsoft/BCApps
+type: application
+version: 27.3.1
+
+...
+files:
+  business-central-27.3.1.tgz: sha256:2ae7f4e5ed9239af1551684087da6f9bc349a4a7c775d91c2b9ea0772508eda7
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrKPGdCRDBAlRakKNZZEUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3Jn2DqaGnFB1MUNnWwlEg/kyLrK7b8AHDjpYRqQIh2IQiMW
+IQRMShuNyz2FyCU23DTBAlRakKNZZAAA3K4QAMmtM7Fi8PhFNIF9/cpijEICuPSx
+Y+ddFVuKVfPk7SEjG6Czlpu/yo9Vv+G4CMDh4mYpMAZsMtqsMIjvmPhqhfKDgN1U
+SbOYCr+hdwr+ezO4xB0TwIiyai13yAZfgbHHJQmaImJMCSDwHQOP7c05LwdLPT6z
+LioEV/onLBD5oRFWEX+lHGEsLD+BT9IBlZcNCtkmU/F2gz8xSPUCGvWLQ458x72K
+5TKJrxWuGyAL1y7ARnDuXxscmhuWjY8tDzxL5fwnBHKwCOJO1lHSnA3gYthb2cjJ
+YRe5ksTT7Pc2PvivFX1O6HD/Z2z/+dW9I8eeRaMG7wdGWlw9CrIeZcfwS4AaRUcM
+447MhFSmCXjeGQkiL/abSUCTl1EcriAoupNfibD4ZoCsobFkvi21AV7zV6qKA7FW
+TCq10jH05aucuojq4S3DzVtMwkLqYrus3PYYtQQ2T5h8oQvqJ0g1e93kSuv3C0Hf
+JBkfrghO288Eprvkl7V2RUWx63uH2pxDoKruvPmAHfsmPRpnrGPC7i7xz6cKj3BV
+yTMEX1TGQkPz6+c9BlakLrCBSC3RIur3H0FkGidGmqANy+n6UXk15Cj0aBq1O7NJ
+wQD9GYgvt0u+CkQDHAfSS5a7TaR7n46QiB45BIZyX1hMseVD5kUmBlrDjUdFAyN2
+WMHNkdcJgO6k5xpr
+-----END PGP SIGNATURE-----
